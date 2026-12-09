@@ -1,0 +1,87 @@
+1
+00:00:02,800 --> 00:00:06,200
+OCEAN süreciyle harika komutlar verelim!
+
+2
+00:00:06,200 --> 00:00:10,800
+O, Hedef anlamına gelir. Net bir hedef   belirleyin! İster bir konuyu açıklıyor olun,
+
+3
+00:00:10,800 --> 00:00:16,160
+ister bir hikaye yazın, ne istediğinizi net biçimde tanımlamak, modelin tam olarak ihtiyacınız olanı sunmasına yardımcı olur.
+
+4
+00:00:16,160 --> 00:00:19,480
+Örneğin, şöyle başlayın: 'İklim değişikliğinin ne olduğunu açıklamak istiyorum'
+
+5
+00:00:19,480 --> 00:00:24,080
+Bu, modele izleyeceği temel bir hedef belirler.
+
+6
+00:00:24,080 --> 00:00:31,200
+C, Bağlam anlamına gelir. Modele tüm
+arka plan bilgilerini verin: hedef kitle, stil, temel ayrıntılar.
+
+7
+00:00:31,200 --> 00:00:36,120
+Komutu şu şekilde genişletebilirsiniz: 'İklim değişikliğinin ne olduğunu ortaokul öğrencilerine,
+
+8
+00:00:36,120 --> 00:00:42,120
+samimi ve basit bir dille açıkla.' Bu da uygun üslubu ve tonu belirlemeye yardımcı olur.
+
+9
+00:00:42,120 --> 00:00:48,080
+E harfi örnekler içindir. Modelin çıktısını yönlendirmek için modele istediğiniz örnekleri verin.
+
+10
+00:00:48,080 --> 00:00:53,160
+Örneğin, bilim konularını basit ve ilgi çekici bir şekilde açıklayarak anlatan diğer eğitici videoların bağlantılarını verebilir ya da bu videoları tarif edebilirsiniz.
+
+11
+00:00:53,160 --> 00:00:58,160
+Bu modelinin istenen çıktı stilini anlamasına yardımcı olur.
+
+12
+00:00:58,160 --> 00:01:02,480
+A, Değerlendirmek anlamına gelir. Modelden elde edilen çıktıyı değerlendirin.
+
+13
+00:01:02,480 --> 00:01:09,080
+Hedefinizle örtüşüyor mu? Açıklık, alaka ve olası haksızlık veya yanlılık açısından kontrol edin. Örneğin,
+
+14
+00:01:09,080 --> 00:01:15,640
+'Bunu anlamak kolay mı?' ve 'İhtiyacım olan her şeyi kapsıyor mu?' diye sorun; böylece konuya uygun olduğundan emin olabilirsiniz.
+
+15
+00:01:15,640 --> 00:01:20,120
+N, Müzakere Et anlamına gelir. Mükemmel değilse, müzakere edin.
+
+16
+00:01:20,120 --> 00:01:22,560
+Modele çıktısını istediğinize daha yakın hâle getirmek için
+
+17
+00:01:22,560 --> 00:01:26,240
+net bilgiler ve dürüst geri bildirimler vererek onu iyileştirin.
+
+18
+00:01:26,240 --> 00:01:29,920
+Sonuç yeterince yaklaştığında, gerisi size kalıyor... yani insan editöre.
+
+19
+00:01:32,640 --> 00:01:37,280
+Son olarak, çalışmayı kendiniz gözden geçirin ve düzenleyin. Model, işin büyük kısmını halletti.
+
+20
+00:01:37,280 --> 00:01:41,920
+Ancak sizin son ve eşsiz dokunuşunuz
+kalite ve doğruluğu sağlar.
+
+21
+00:01:41,920 --> 00:01:47,480
+"Benim eserim" dediğiniz her eser,
+gerçekten de sizin eseriniz olmalı!
+
