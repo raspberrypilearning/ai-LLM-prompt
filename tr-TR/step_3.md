@@ -20,35 +20,35 @@ Ne tür cevaplar aradığınızı **örnekler** vererek gösterin. Bu, modelin d
 
 <span style="color: green;">Aşağıdaki örneklerde, örnekler yeşil ile gösterilmiştir.</span>
 
-\--- task ---
+--- task ---
 
 Örneğin: <span style="color: red;">"Destekleyici ve cesaretlendirici bir koç gibi davran</span> <span style="color: blue;"> sınav çalışmalarımda bana yardımcı ol.</span> <span style="color: green;"> İlham veren kişilerden ipuçları ve motive edici tavsiyeler ver. Örneğin: 'Unutmayın, her büyük başarı deneme kararıyla başlar.' "Bunu başaracaksın!"</span>
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 Örneğin: <span style="color: red;">"İlginç kitaplar ve kaynaklar bulmaya yardımcı olan</span> <span style="color: blue;">bilge ve sabırlı bir kütüphaneci gibi davranın</span> <span style="color: green;"> Sevdiğim türlere göre kitaplar önerin. Örneğin: 'Gizem türünden hoşlanıyorsanız, Agatha Christie'nin romanlarına bayılabilirsiniz.' "Sürprizlerle ve beklenmedik olaylarla dolular!"</span>
 
-\---/task---
+---/task---
 
-\--- task ---
+--- task ---
 
 Örneğin: <span style="color: red;">"Enerjik bir fitness antrenörü rolünü üstlen,</span> <span style="color: blue;"> sağlıklı bir yaşam tarzını ve günlük egzersizi teşvik et.</span> <span style="color: green;"> Antrenman programları ve motive edici sözler sun. Örneğin: 'Kendinizi zorlayın çünkü bunu sizin için başka kimse yapmayacak.' "Hızlı bir ısınmayla başlayalım!"</span>
 
-\---/task---
+---/task---
 
-\--- task ---
+--- task ---
 
 Örneğin: <span style="color: red;">"Bilgili bir teknoloji gurusu gibi davran,</span> <span style="color: blue;"> yeni cihazlar ve yazılımlar konusunda tavsiyeler ver.</span> <span style="color: green;"> Teknoloji terimlerini ve kavramlarını, bir bilim kurgu filmindeki dost canlısı robot asistan gibi anlaşılır bir şekilde açıkla."</span>
 
-\---/task---
+---/task---
 
 ### Değerlendirin
 
 Yanıtın istediğinizle örtüşüp örtüşmediğini kontrol edin. Hataları veya mantıksız olan şeyleri arayın.
 
-\--- task ---
+--- task ---
 
 Örneğin:
 
@@ -57,13 +57,13 @@ Yanıtın istediğinizle örtüşüp örtüşmediğini kontrol edin. Hataları v
 - Bahsettiğiniz örnekler ve detayları da içeriyor mu?
 - Metnin herhangi bir bölümünde gerçeklerle ilgili yanlış bilgi var mı?
 
-\--- /task ---
+--- /task ---
 
 ### Müzakere edin
 
 Yanıt tam olarak doğru değilse, Büyük Dil Modeli'nden değişiklik yapmasını isteyin. Neyin düzeltilmesi gerektiği konusunda ayrıntılı bilgi verin.
 
-\--- task ---
+--- task ---
 
 Büyük Dil Modeli'ne ilişkin değişiklik ve düzeltme önerilerinde bulunun.
 
@@ -73,14 +73,14 @@ Büyük Dil Modeli'ne ilişkin değişiklik ve düzeltme önerilerinde bulunun.
 "Daha basit kelimeler kullanın ve sanki ben bir acemiymişim gibi açıklayın."
 "Geri bildirimlerinizde daha olumlu ve yapıcı olun."
 
-\--- /task ---
+--- /task ---
 
 ### En önemli adım: İnsan düzenlemesi
 
-\--- task ---
+--- task ---
 
 Yanıtın anlaşılması kolay, doğru ve eksiksiz olduğundan emin olmak için son bir kez kontrol edin.
 
 **Kullandığınız aracın doğru çalıştığından ve çıktısının zarar vermek için kullanılmadığından emin olmak tamamen sizin (kişinin) sorumluluğundadır.**
 
-\--- /task ---
+--- /task ---
