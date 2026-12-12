@@ -8,39 +8,38 @@ Ti diamo il benvenuto nell'entusiasmante mondo dei modelli linguistici di grandi
 
 Seguendo questi passaggi, imparerai a scrivere prompt in modo chiaro per un modello linguistico di grandi dimensioni (LLM), così da ottenere il massimo da questi potenti strumenti di intelligenza artificiale.
 
---- collapse ---
----
-title: Non riesci ad accedere a YouTube? Scarica il video!
----
+## --- collapse ---
 
-Puoi scaricare tutte le risorse per questo progetto [cliccando qui](https://rpf.io/p/it-IT/ai-LLM-prompt-go){:target="_blank"}.
+## title: Non riesci ad accedere a YouTube? Scarica il video!
 
---- /collapse ---
+Puoi scaricare tutte le risorse per questo progetto [cliccando qui](https://rpf.io/p/en/ai-LLM-prompt-go){:target="_blank"}.
 
---- collapse ---
----
-title: Maggiori dettagli
----
+\--- /collapse ---
+
+## --- collapse ---
+
+## title: Maggiori dettagli
 
 Questa guida ti aiuterà a trasformare un’idea semplice in un prompt dettagliato, in modo da far generare testi affidabili da un modello linguistico di grandi dimensioni. Seguendo il processo OCEAN, imparerai a creare un prompt con un chiaro **O**biettivo, **C**ontesto ed **E**sempi, per poi **A**nalizzare l’output del modello linguistico e **N**egoziare finché non rispecchia alla tua idea originale.
 
---- /collapse ---
+\--- /collapse ---
 
 ### Cosa ti serve:
+
 Prima di iniziare, avrai bisogno di accedere a un modello linguistico di grandi dimensioni.
 
-Se sei al di sotto dei limiti di età richiesti o preferisci ospitare **il tuo** modello di lingua grande su un Raspberry Pi, [segui le nostre istruzioni qui](https://projects.raspberrypi.org/it-IT/projects/llm-rpi){:target="_blank"}.
+Se sei al di sotto dei limiti di età richiesti o preferisci ospitare **il tuo** modello di lingua grande su un Raspberry Pi, [segui le nostre istruzioni qui](https://projects.raspberrypi.org/en/projects/llm-rpi){:target="_blank"}.
 
 Esistono anche altri strumenti online, ma la maggior parte richiede la registrazione con un indirizzo email valido. Alcuni esempi includono:
-- [Google Gemini](https://gemini.google.com/){:target="_blank"} [(T&C: 13 anni di età)](https://support.google.com/gemini/answer/13278668?hl=it-IT#zippy=%2Ccant-access-this-service){:target="_blank"}
-- [ChatGPT](https://www.chat.openai.org){:target="_blank"} [(T&C: 13 anni di età)](https://help.openai.com/en/articles/8313401-is-chatgpt-safe-for-all-ages){:target="_blank"}
+
+- [Google Gemini](https://gemini.google.com/){:target="_blank"} [(T&C: 13 years of age)](https://support.google.com/gemini/answer/13278668?hl=en-GB#zippy=%2Ccant-access-this-service:~:text=mobile%20app.-,What%20you%20need,-To%20use%20the){:target="_blank"}
+- [ChatGPT](https://www.chat.openai.org){:target="_blank"} [(T&C: 13 years of age)](https://help.openai.com/en/articles/8313401-is-chatgpt-safe-for-all-ages){:target="_blank"}
 
 **Se ti iscrivi a uno di questi servizi, ricordati di seguire le loro norme di sicurezza.**
 
---- collapse ---
----
-title: Perché consigliamo agli studenti più grandi di utilizzare questa risorsa?
----
+## --- collapse ---
+
+## title: Perché consigliamo agli studenti più grandi di utilizzare questa risorsa?
 
 Se hai meno di 13 anni, è importante capire come mantenere al sicuro le tue informazioni personali. La Raspberry Pi Foundation è molto attenta a proteggere i tuoi dati e la tua privacy.
 
@@ -56,5 +55,5 @@ Inoltre, è importante sapere che l'intelligenza artificiale generativa può a v
 
 Divertiti a imparare e a creare con l'intelligenza artificiale generativa!
 
---- /collapse ---
+\--- /collapse ---
 
