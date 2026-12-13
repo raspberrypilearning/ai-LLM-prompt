@@ -1,0 +1,18 @@
+title: Escreva um prompt para um grande modelo de linguagem
+hero_image: images/banner.png
+description: Siga o processo OCEAN de criação de prompt para fazer prompts confiáveis, claros e que te darão o que você quer de um LLM!
+version: 4
+listed: true
+copyedit: false
+last_tested: "2022-05-19"
+steps:
+  - 
+    title: Introdução
+  - 
+    title: Escreva um prompt para um LLM
+    completion:
+      - engaged
+  - 
+    title: Defina uma persona para um LLM
+    completion:
+      - external
