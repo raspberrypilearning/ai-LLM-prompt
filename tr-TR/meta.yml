@@ -6,12 +6,13 @@ listed: true
 copyedit: false
 last_tested: "2022-05-19"
 steps:
-  - title: Giriş
-  - title: Büyük Dil Modeli geliştirin
+  - 
+    title: Giriş
+  - 
+    title: Büyük Dil Modeli geliştirin
     completion:
       - engaged
-  - title: Büyük Dil Modeli için bir kişilik profili oluşturun
+  - 
+    title: Büyük Dil Modeli için bir kişilik profili oluşturun
     completion:
-    - internal
-    completion: 
-    - external
+      - harici

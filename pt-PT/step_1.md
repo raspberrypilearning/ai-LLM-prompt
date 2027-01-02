@@ -8,23 +8,21 @@ Bem-vindo ao mundo emocionante dos large language models!
 
 Ao seguir estes passos, irás aprender como fazer um prompt de um large language model (LLM) de uma forma clara, para obter os melhores resultados através destas poderosas ferramentas de IA.
 
---- collapse ---
----
-title: Não tens Youtube? Descarrega o vídeo!
----
+## --- collapse ---
+
+## title: Não tens Youtube? Descarrega o vídeo!
 
 Podes descarregar todos os recursos para este projeto [ao clicar aqui](https://rpf.io/p/pt-PT/ai-LLM-prompt-go){:target="_blank"}.
 
---- /collapse ---
+\--- /collapse ---
 
---- collapse ---
----
-title: Mais detalhes
----
+## --- collapse ---
+
+## title: Mais detalhes
 
 Este guia vai ajudar-te a começares com uma ideia simples e torná-la num prompt detalhado que produzirá um texto de confiança de um LLM. Ao seguir o processo OCEAN, vais aprender como criar um prompt com um **O**bjetivo, **C**ontexto e **E**xemplos claros, e depois **A**valiar os resultados do LLM e **N**egociar até que os resultados correspondam à tua ideia original.
 
---- /collapse ---
+\--- /collapse ---
 
 ### Vais precisar de:
 
@@ -39,10 +37,9 @@ Estão disponíveis outras ferramentas online, mas exigem que faças um registo 
 
 **Se iniciares sessão numa conta com um destes serviços, lembra-te de seguir as suas políticas de segurança.**
 
---- collapse ---
----
-title: Porque recomendamos que os alunos mais velhos usem este recurso?
----
+## --- collapse ---
+
+## title: Porque recomendamos que os alunos mais velhos usem este recurso?
 
 Se tiveres menos de 13 anos, é importante que entendas como manter as tuas informações pessoais seguras. A Fundação Raspberry Pi é muito cuidadosa com a proteção dos teus dados e da tua privacidade.
 
@@ -58,5 +55,5 @@ Deves ter notado que muitos serviços online pedem aos utilizadores que tenham p
 
 Diverte-te a aprender e a criar com a IA Generativa!
 
---- /collapse ---
+\--- /collapse ---
 
